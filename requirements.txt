@@ -1,0 +1,15 @@
+datasets
+google-generativeai
+torch
+soundfile
+regex
+safetensors
+tokenizers
+librosa
+numpy==1.26.4
+accelerate
+transformers
+torch
+espnet2
+espnet
+torchaudio
